@@ -51,7 +51,8 @@ https://raw.githubusercontent.com/wiki/xianlimei/liaixian11030/20.png
 https://raw.githubusercontent.com/wiki/xianlimei/liaixian11030/21.png
 
 SAPI:Server Application Programming Interface 服务器端应用编程端口。研究过PHP架构的同学应该知道这个东东的重要性，它提供了一个接口，使得PHP可以和其他应用进行交互数据。 
-上述摘自http://www.nowamagic.net/librarys/veda/detail/1285，用户可以详细了解跟zend引擎相关的教程，笔者不再废话。
+上述摘自http://www.nowamagic.net/librarys/veda/detail/1285
+用户可以详细了解跟zend引擎相关的教程，笔者不再废话。
 
 通过上图知道了php对外的接口是通过sapi，那么php内部是怎么运转的呢？一次请求到结束的生命周期是什么样的呢？
 php多线程生命周期
