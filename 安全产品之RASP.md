@@ -55,6 +55,7 @@ SAPI:Server Application Programming Interface 服务器端应用编程端口。�
 用户可以详细了解跟zend引擎相关的教程，笔者不再废话。
 
 通过上图知道了php对外的接口是通过sapi，那么php内部是怎么运转的呢？一次请求到结束的生命周期是什么样的呢？
+
 php多线程生命周期
 
 ![](https://raw.githubusercontent.com/wiki/xianlimei/liaixian11030/22.png)
@@ -66,6 +67,7 @@ php多进程生命周期
 https://raw.githubusercontent.com/wiki/xianlimei/liaixian11030/23.png
 
 上述的生命周期，其实对应的php zend引擎对应的hook阶段，知道这些阶段了，你想做什么事情，易如反掌了吧^_^
+
 php多线程hook
 
 ![](https://raw.githubusercontent.com/wiki/xianlimei/liaixian11030/24.png)
